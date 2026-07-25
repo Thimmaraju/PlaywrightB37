@@ -9,7 +9,7 @@ const creds = {
 for (let data in creds) {
 
 
-    test(`Verify login with invalid credentials - ${data}`, async function ({ page }) {
+    test(`Verify login with invalid credentials - ${creds[data].username} and ${creds[data].password}`, async function ({ page }) {
         await page.goto('/web/index.php/auth/login');
         await page.getByRole('textbox', { name: 'Username' }).fill(creds[data].username);
         await page.getByRole('textbox', { name: 'Password' }).fill(creds[data].password);

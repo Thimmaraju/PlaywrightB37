@@ -53,7 +53,7 @@ for (let title in jobtitles) {
         console.log("Job title entered")
 
         console.log("Adding job description")
-        await page.getByPlaceholder('Type description here').fill("jobtitledata.jobdescription")
+        await page.getByPlaceholder('Type description here').fill("jobtitledata.jobdescription".repeat(4))
         console.log("Job description entered")
 
         console.log("Adding notes")

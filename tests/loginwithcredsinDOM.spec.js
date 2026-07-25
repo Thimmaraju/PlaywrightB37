@@ -4,9 +4,9 @@ test('Verify login', async ({ page }) => {
 
     await page.goto('/web/index.php/auth/login');
 
-    const usernametext = await page.locator('(//p[@class="oxd-text oxd-text--p"])[1]').textContent()
+    const usernametext = await page.locator('(//p[@class="oxd-text oxd-text--p"])[1]').textContent().trim()
 
-    console.log(usernametext)  // "Username : Admin"
+    console.log(usernametext)  // "     Username : Admin    "
 
     const username = usernametext.split(" ")[2] 
 
