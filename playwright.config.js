@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
-require('dotenv').config()
+import dotenv from 'dotenv';
+dotenv.config();
 
 /**
  * Read environment variables from file.
