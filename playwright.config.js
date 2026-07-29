@@ -20,7 +20,7 @@ export default defineConfig({
 
   globalTimeout: 60*60*1000,
 
-  timeout : 600000,
+  timeout : 60000,
 
   expect:{
     timeout: 20*1000
