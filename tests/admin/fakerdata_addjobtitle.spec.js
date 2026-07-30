@@ -6,7 +6,7 @@ import jobtitledata from "../../testdata/addjobtitle.json"
 
 import { generateUniqueJobTitle } from '../../utilities/testDataUtils.js';
 
-test("Verify add job title",{tag: "@Raju"}, async ({ page }) => {
+test("Verify add job title",{tag: "@raju"}, async ({ page }) => {
 
     console.log("Navigating to login page")
     await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login')

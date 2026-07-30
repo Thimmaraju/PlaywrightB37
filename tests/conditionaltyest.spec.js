@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
 
-test('conditional test', async ({ page }) => {
+test('conditional test',{tag: ["@smoke", "@raju"]}, async ({ page }) => {
 
-    test.fail()
+    //test.fail()
     //test.slow() // tripple the test timeout 
     await page.goto('/web/index.php/auth/login')
     await page.getByRole("textbox", { name: 'Username' }).fill("Admin");

@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 import data from "../testdata/demoqa.json"
 
-test('test box ', async ({ page }) => {
+test.only('test box ', async ({ page }) => {
 
     await page.goto('https://demoqa.com/text-box')
     

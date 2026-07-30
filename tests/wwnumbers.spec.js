@@ -2,7 +2,7 @@
 import { test, expect } from '@playwright/test';
 
 
-test('Verify logo visible', async ({ page }) => {
+test('Verify veg cart ',{tag: "@smoke"}, async ({ page }) => {
 
     await page.goto('https://rahulshettyacademy.com/seleniumPractise/#/')
 
