@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-import data from "../../testdata/addemp.json"
+import data from "../../../testdata/addemp.json"
 
 const ExcelJS = require('exceljs');
 const path = require('path');

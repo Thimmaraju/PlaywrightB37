@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import buzzData from '../../testdata/buzz.json';
+import buzzData from '../../../testdata/buzz.json';
 
 
 for(let i=0; i<10; i++)

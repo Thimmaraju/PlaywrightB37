@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-import data from "../testdata/demoqa.json"
+import data from "../../testdata/demoqa.json"
 
 test.only('test box ', async ({ page }) => {
 
