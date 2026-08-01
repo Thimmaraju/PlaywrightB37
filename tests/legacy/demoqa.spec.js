@@ -10,7 +10,7 @@ test.only('test box ', async ({ page }) => {
 
     await expect(page.locator('//h1[@class="text-center"]')).toHaveText('Text Box')
 
-    await page.locator('#userName').fill(data.fullname)
+    await page.locator('#userName').pressSequentially(data.fullname, {delay:4000})
 
     await page.locator('input[placeholder="name@example.com"]').fill(data.emailaddress)
 
