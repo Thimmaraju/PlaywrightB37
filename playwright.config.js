@@ -54,9 +54,21 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
+
+      {
+      name: "setup",
+      use: {
+        ...devices['Desktop Chrome'],
+        channel: 'chrome'
+      },
+      testMatch: /.*\.setup\.js/,
+    },
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: { ...devices['Desktop Chrome'] ,
+         // storageState : '.auth/user.json'
+      },
+       //dependencies : ["setup"],
     },
 
     {
@@ -84,10 +96,13 @@ export default defineConfig({
     //   name: 'Microsoft Edge',
     //   use: { ...devices['Desktop Edge'], channel: 'msedge' },
     // },
-    // {
-    //   name: 'Google Chrome',
-    //   use: { ...devices['Desktop Chrome'], channel: 'chrome' },
-    // },
+    {
+      name: 'Google Chrome',
+      use: { ...devices['Desktop Chrome'], channel: 'chrome',
+             storageState: ".auth/user.json"
+       },
+       dependencies : ["setup"],
+    },
   ],
 
   /* Run your local dev server before starting the tests */
