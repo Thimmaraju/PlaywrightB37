@@ -27,7 +27,7 @@ test('Verify login', async ({ page }) => {
 })
 
 
-test.only("filter products ",async ({page}) =>{
+test("filter products ",async ({page}) =>{
 
   await page.goto('https://rahulshettyacademy.com/seleniumPractise/#/')
 

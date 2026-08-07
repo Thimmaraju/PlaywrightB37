@@ -5,7 +5,7 @@ import { test, expect } from "@playwright/test"
 test.describe("group 1 ", () => {
 
 
-    test.only("test case 1", () => {
+    test("test case 1", () => {
 
         console.log("test 1")
     })
@@ -39,7 +39,7 @@ test.describe("group 1 ", () => {
 test.describe("group 2", () => {
 
 
-    test.only("test case 5", () => {
+    test("test case 5", () => {
 
         console.log("test 5")
     })

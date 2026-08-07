@@ -67,7 +67,7 @@ test.describe("group 2", () => {
     })
 
 
-    test.only("test case 6", () => {
+    test("test case 6", () => {
 
 
 
